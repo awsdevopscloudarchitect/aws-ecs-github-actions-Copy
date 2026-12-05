@@ -7,7 +7,7 @@
   ],
   "cpu": "256",
   "memory": "512",
-  "executionRoleArn": "arn:aws:iam::488914879248:role/ecsTaskExecutionRole70",
+  "executionRoleArn": "arn:aws:iam::488914879248:role/ecsTaskExecutionRole",
   "containerDefinitions": [
     {
       "name": "website",
